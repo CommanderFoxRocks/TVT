@@ -1,0 +1,37 @@
+{
+  "name": "ClubTesla",
+  "globIgnorePaths": ["**/*.spec.lua","Packages/**/wally.toml","**/*_ignore.lua"],
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Packages": {
+        "$path": "Packages"
+      },
+      "Shared": {
+        "$path": "src/ReplicatedStorage"
+      },
+      "GameData": {
+        "$path": "src/GameData"
+      }
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Source": {
+        "$path": "src/ServerScriptService"
+      }
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Source": {
+          "$path": "src/StarterPlayerScripts"
+        }
+      }
+    }
+  }
+}
